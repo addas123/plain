@@ -1,0 +1,6 @@
+{
+  "name": "Plainphrase",
+  "description": "A minimal, distraction-free paraphrasing tool that rewrites text naturally across tones with one click and full dark mode support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
